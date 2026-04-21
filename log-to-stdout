@@ -1,0 +1,5 @@
+#!/bin/sh
+
+set -e
+
+tail -q -F "$@" 2> /dev/null
